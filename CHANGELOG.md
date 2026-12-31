@@ -1,3 +1,9 @@
+## MT4 1.11
+
+Technical Hub 1.11 combines Ichimoku, Dual RSI, MACD and MTF candles in one MT4 indicator. RSI and MACD can run together. MACD has a separate reference view and divergence markers. Use the bottom toolbar to change candle timeframe and count. The panel can float independently or dock beside Risk Manager.
+
+22 former inputs now use source defaults.
+
 # Changes
 
 ## 1.02
